@@ -48,5 +48,5 @@ jobs:
 
       - name: Verify canonical publication bytes
         run: >-
-          node scripts/verify-pages.mjs https://antonsoo.github.io/akzent/ dist
+          node scripts/verify-pages.mjs https://anthonymerx.github.io/akzent/ dist
           --out "$RUNNER_TEMP/akzent-hosted.json" --wait 120
